@@ -1,26 +1,42 @@
 <!DOCTYPE html>
 <html>
 
+
 <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
     <title>Git Practice</title>
     <style>
         * {
             padding: 0;
             margin: 0;
-            font-family: 'Courier New', Courier, monospace;
-            box-sizing: border-box;
+            font-family: "Montserrat", sans-serif;
+
         }
 
-        body {}
+        body {
+            width: 1200px;
+            margin: 0 auto;
+            overflow: hidden;
+            background: rgb(255, 255, 255);
+        }
 
-        .conatiner {}
+        .container {
+            background-color: white;
+            height: 800px;
+            width: 1000px;
+            overflow: hidden;
+border: solid 1px grey;
+        }
 
         .navbar {
             height: 50px;
             display: flex;
             justify-content: space-between;
             align-items: center;
-            background-color: black;
+
         }
 
         ul {
@@ -32,55 +48,164 @@
         }
 
         li {
-            color: white;
+            color: rgb(0, 0, 0);
             list-style: none;
 
             font-size: 13px;
             font-weight: 600;
         }
 
-        h2 {
-            color: white;
-            font-size: 13px;
-            border: solid 1px white;
-            padding: 12px;
-            border-radius: 4px;
-            /* background: white; */
+        .logo {
+            margin-left: 60px;
         }
 
-        button {
-            color: white;
-            font-size: 13px;
-            border: solid 1px white;
-            padding: 12px;
-            border-radius: 4px;
-            background: none;
+        .left {
+ margin-right: 50px;
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            align-items: center;
+            z-index: 1;
         }
-        li:hover {
+
+        h2 {
             background-color: white;
             color: black;
+
+
+            font-size: 13px;
+            border: none;
             padding: 12px;
-            border-radius: 8px;
-        }
-        button:hover {
-               background-color: white;
-            color: black;
-            /* padding: 12px; */
-            /* border-radius: 8px; */
+            border-radius: 42px;
         }
 
-        h2:hover {
-              background-color: white;
+        .sign {
+            background-color: white;
             color: black;
+            width: 100px;
+
+            font-size: 13px;
+            border: none;
+            padding: 12px;
+            border-radius: 42px;
+        }
+
+
+
+
+
+
+
+
+
+        p {
+            margin-bottom: 22px;
+            font-size: 13px;
+            color: #6d6a6a;
+        }
+
+        .main {
+            position: relative;
+            top: 100px;
+            width: 563px;
+            margin-left: 70px;
+        }
+
+
+        .main h1 {
+            text-transform: uppercase;
+            font-size: 50px;
+            margin-bottom: 31px;
+
+
+        }
+
+        .btn {
+            display: flex;
+            gap: 8px;
+        }
+
+        .btn button {
+            background-color: #84B74F;
+            color: rgb(255, 255, 255);
+            /* width: 100px; */
+            font-size: 13px;
+            border: none;
+            padding: 16px 20px;
+            border-radius: 42px;
+
+
+        }
+
+        button.btn2 {
+            background: none;
+
+            color: rgb(0 0 0);
+
+            border: solid 1px grey;
+            font-size: 13px;
+
+
+            border-radius: 42px;
+        }
+
+
+
+        .dish {
+            position: relative;
+        }
+
+        .dish img {
+            width: 300px;
+            position: absolute;
+            left: 550px;
+            z-index: 2;
+
+        }
+
+        .top-action {
+            width: 30px;
+            height: 30px;
+            border: none;
+overflow: hidden;
+            border-radius: 50%;
+            background: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+        }
+
+        .top-action img {
+            width: 16px;
+        }
+
+        .text {
+            text-align: left;
+        }
+
+        .vector {
+            position: relative;
+        }
+
+        .vector img {
+
+
+            position: absolute;
+            left: 526px;
+            top: -150px;
+
         }
     </style>
+
+
 </head>
 
 <body>
-    <div class="conatiner">
+    <div class="container">
         <div class="navbar">
             <div class="logo">
-                <h2>Website</h2>
+                <h2>FOODIED</h2>
             </div>
             <ul>
                 <li>Home</li>
@@ -88,15 +213,61 @@
                 <li>Services</li>
                 <li>About</li>
             </ul>
-            <button>Sign in</button>
+
+            <div class="left">
+                <div class="top-action"><img src="assest/search.png" alt=""></div>
+                <div class="top-action"><img src="assest/shopping-bag.png" alt=""></div>
+                <button class="sign">Sign up</button>
+
+            </div>
+
         </div>
 
-        <h1>
-            Learning - git & GitHub
-        </h1>
-        <p>
-            My road map for frontend dev
-        </p>
+
+
+
+
+
+
+
+        <div class="main">
+
+
+            <div class="dish">
+                <img src="assest/dish.png" alt="">
+            </div>
+            <div class="vector">
+                <img src="assest/Vector 1.svg" alt="">
+            </div>
+
+            <div class="text">
+                <h1>
+                    Just Come To <br>
+                    Foodied & Order
+                </h1>
+
+
+                <p>
+                    Foodie Hub is your ultimate destination for delicious food. Explore a wide variety of
+                    mouth-watering
+                    dishes, from juicy burgers and crispy pizzas to fresh salads and tasty desserts.
+                </p>
+
+
+
+            </div>
+
+            <div class="btn">
+                <button>Order Now</button>
+
+                <button class="btn2">Explore More</button>
+
+
+            </div>
+        </div>
+
+
+
     </div>
 </body>
 
