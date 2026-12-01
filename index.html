@@ -13,22 +13,31 @@
             padding: 0;
             margin: 0;
             font-family: "Montserrat", sans-serif;
+            box-sizing: border-box;
 
         }
 
         body {
-            width: 1200px;
+            width: 100%;
+            min-width: 1440px;
             margin: 0 auto;
-            overflow: hidden;
+            /* overflow: hidden; */
             background: rgb(255, 255, 255);
         }
 
         .container {
             background-color: white;
-            height: 800px;
-            width: 1000px;
-            overflow: hidden;
-border: solid 1px grey;
+
+            /* overflow: hidden; */
+            border: solid 1px grey;
+            width: 1200px;
+            margin: 0 auto;
+            min-height: 100vh;
+        }
+
+        .hero {
+            width: 100%;
+            height: 680px;
         }
 
         .navbar {
@@ -36,6 +45,7 @@ border: solid 1px grey;
             display: flex;
             justify-content: space-between;
             align-items: center;
+
 
         }
 
@@ -51,8 +61,9 @@ border: solid 1px grey;
             color: rgb(0, 0, 0);
             list-style: none;
 
-            font-size: 13px;
+            font-size: 14px;
             font-weight: 600;
+            z-index: 10;
         }
 
         .logo {
@@ -60,7 +71,7 @@ border: solid 1px grey;
         }
 
         .left {
- margin-right: 50px;
+            margin-right: 50px;
             display: flex;
             gap: 10px;
             justify-content: center;
@@ -73,7 +84,7 @@ border: solid 1px grey;
             color: black;
 
 
-            font-size: 13px;
+            font-size: 20px;
             border: none;
             padding: 12px;
             border-radius: 42px;
@@ -98,7 +109,7 @@ border: solid 1px grey;
 
 
 
-        p {
+        .text p {
             margin-bottom: 22px;
             font-size: 13px;
             color: #6d6a6a;
@@ -106,9 +117,11 @@ border: solid 1px grey;
 
         .main {
             position: relative;
-            top: 100px;
+            top: 134px;
             width: 563px;
             margin-left: 70px;
+
+
         }
 
 
@@ -158,7 +171,7 @@ border: solid 1px grey;
         .dish img {
             width: 300px;
             position: absolute;
-            left: 550px;
+            left: 580px;
             z-index: 2;
 
         }
@@ -167,7 +180,7 @@ border: solid 1px grey;
             width: 30px;
             height: 30px;
             border: none;
-overflow: hidden;
+            overflow: hidden;
             border-radius: 50%;
             background: #ffffff;
             display: flex;
@@ -192,9 +205,81 @@ overflow: hidden;
 
 
             position: absolute;
-            left: 526px;
-            top: -150px;
+            left: 546px;
+            top: -287px;
+        }
 
+
+
+        .menu {
+
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .card {
+            position: relative;
+            background-color: white;
+            /* border: solid 1px grey; */
+            border-radius: 18px;
+            width: 240px;
+            min-height: 302px;
+            padding: 13px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 80px;
+            box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.10);
+        }
+
+
+        .card img {
+            position: absolute;
+            width: 172px;
+            border: solid 10px #84B74F;
+            border-radius: 92px;
+            top: -57px;
+        }
+
+        p.description {
+            font-size: 12px;
+            text-align: center;
+        }
+
+        .card button {
+            background-color: #84B74F;
+            color: rgb(255, 255, 255);
+            /* width: 100px; */
+            font-size: 13px;
+            border: none;
+            padding: 16px 20px;
+            border-radius: 42px;
+        }
+
+        .price {
+
+            color: rgb(0, 0, 0);
+            /* width: 100px; */
+            font-size: 13px;
+            border: 1px solid #aaaaaa;
+            padding: 16px 20px;
+            border-radius: 42px;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .card h3 {
+            margin-top: 112px;
         }
     </style>
 
@@ -203,71 +288,215 @@ overflow: hidden;
 
 <body>
     <div class="container">
-        <div class="navbar">
-            <div class="logo">
-                <h2>FOODIED</h2>
+        <div class="hero">
+
+
+            <div class="navbar">
+                <div class="logo">
+                    <h2>FOODIED</h2>
+                </div>
+                <ul>
+                    <li>Home</li>
+                    <li>Contact</li>
+                    <li>Services</li>
+                    <li>About</li>
+                </ul>
+
+                <div class="left">
+                    <div class="top-action"><img src="assest/search.png" alt=""></div>
+                    <div class="top-action"><img src="assest/shopping-bag.png" alt=""></div>
+                    <button class="sign">Sign up</button>
+
+                </div>
+
             </div>
-            <ul>
-                <li>Home</li>
-                <li>Contact</li>
-                <li>Services</li>
-                <li>About</li>
-            </ul>
 
-            <div class="left">
-                <div class="top-action"><img src="assest/search.png" alt=""></div>
-                <div class="top-action"><img src="assest/shopping-bag.png" alt=""></div>
-                <button class="sign">Sign up</button>
 
+
+
+
+
+
+
+            <div class="main">
+
+
+                <div class="dish">
+                    <img src="assest/dish.png" alt="">
+                </div>
+                <div class="vector">
+                    <img src="assest/Vector 1.svg" alt="">
+                </div>
+
+                <div class="text">
+                    <h1>
+                        Just Come To <br>
+                        Foodied & Order
+                    </h1>
+
+
+                    <p>
+                        Foodie Hub is your ultimate destination for delicious food. Explore a wide variety of
+                        mouth-watering
+                        dishes, from juicy burgers and crispy pizzas to fresh salads and tasty desserts.
+                    </p>
+
+
+
+                </div>
+
+                <div class="btn">
+                    <button>Order Now</button>
+
+                    <button class="btn2">Explore More</button>
+
+
+                </div>
             </div>
-
         </div>
+        <!-- order section -->
 
+        <div class="menu">
+            <div class="card">
+                <img src="assest/image 2.png" alt="">
 
-
-
-
-
-
-
-        <div class="main">
-
-
-            <div class="dish">
-                <img src="assest/dish.png" alt="">
-            </div>
-            <div class="vector">
-                <img src="assest/Vector 1.svg" alt="">
-            </div>
-
-            <div class="text">
-                <h1>
-                    Just Come To <br>
-                    Foodied & Order
-                </h1>
-
-
-                <p>
-                    Foodie Hub is your ultimate destination for delicious food. Explore a wide variety of
-                    mouth-watering
-                    dishes, from juicy burgers and crispy pizzas to fresh salads and tasty desserts.
+                <h3>Chiken Dish</h3>
+                <div class="stars">
+                    ⭐⭐⭐⭐⭐
+                </div>
+                <p class="description">
+                    Crispy golden chicken with juicy meat inside.
                 </p>
+                <div class="buttons">
+                    <p class="price">$3.50</p>
 
-
+                    <button type="button">Buy Now</button>
+                </div>
 
             </div>
 
-            <div class="btn">
-                <button>Order Now</button>
+            <div class="card">
+                <img src="assest/image 2.png" alt="">
 
-                <button class="btn2">Explore More</button>
+                <h3>Chiken Dish</h3>
+                <div class="stars">
+                    ⭐⭐⭐⭐⭐
+                </div>
+                <p class="description">
+                    Crispy golden chicken with juicy meat inside.
+                </p>
+                <div class="buttons">
+                    <p class="price">$3.50</p>
 
+                    <button type="button">Buy Now</button>
+                </div>
+            </div>
 
+            <div class="card">
+                <img src="assest/image 3.png" alt="">
+
+                <h3>Chiken Dish</h3>
+                <div class="stars">
+                    ⭐⭐⭐⭐⭐
+                </div>
+                <p class="description">
+                    Crispy golden chicken with juicy meat inside.
+                </p>
+                <div class="buttons">
+                    <p class="price">$3.50</p>
+
+                    <button type="button">Buy Now</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="assest/image 4.png" alt="">
+
+                <h3>Chiken Dish</h3>
+                <div class="stars">
+                    ⭐⭐⭐⭐⭐
+                </div>
+                <p class="description">
+                    Crispy golden chicken with juicy meat inside.
+                </p>
+                <div class="buttons">
+                    <p class="price">$3.50</p>
+
+                    <button type="button">Buy Now</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="assest/image 4.png" alt="">
+
+                <h3>Chiken Dish</h3>
+                <div class="stars">
+                    ⭐⭐⭐⭐⭐
+                </div>
+                <p class="description">
+                    Crispy golden chicken with juicy meat inside.
+                </p>
+                <div class="buttons">
+                    <p class="price">$3.50</p>
+
+                    <button type="button">Buy Now</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="assest/image 4.png" alt="">
+
+                <h3>Chiken Dish</h3>
+                <div class="stars">
+                    ⭐⭐⭐⭐⭐
+                </div>
+                <p class="description">
+                    Crispy golden chicken with juicy meat inside.
+                </p>
+                <div class="buttons">
+                    <p class="price">$3.50</p>
+
+                    <button type="button">Buy Now</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="assest/image 4.png" alt="">
+
+                <h3>Chiken Dish</h3>
+                <div class="stars">
+                    ⭐⭐⭐⭐⭐
+                </div>
+                <p class="description">
+                    Crispy golden chicken with juicy meat inside.
+                </p>
+                <div class="buttons">
+                    <p class="price">$3.50</p>
+
+                    <button type="button">Buy Now</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="assest/image 4.png" alt="">
+
+                <h3>Chiken Dish</h3>
+                <div class="stars">
+                    ⭐⭐⭐⭐⭐
+                </div>
+                <p class="description">
+                    Crispy golden chicken with juicy meat inside.
+                </p>
+                <div class="buttons">
+                    <p class="price">$3.50</p>
+
+                    <button type="button">Buy Now</button>
+                </div>
             </div>
         </div>
 
 
-
+        <div class="conatact"></div>
     </div>
 </body>
 
