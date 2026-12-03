@@ -36,7 +36,7 @@
 
         .hero {
             width: 100%;
-          min-height: 680px;
+            min-height: 680px;
         }
 
         .navbar {
@@ -63,6 +63,12 @@
             font-size: 14px;
             font-weight: 600;
             z-index: 10;
+            cursor: pointer;
+        }
+
+        li:hover {
+            /* color: #a2d66b; */
+            transform: scale(1.2);
         }
 
         .logo {
@@ -73,7 +79,7 @@
             margin-right: 50px;
             display: flex;
             gap: 10px;
-        
+
             align-items: center;
             z-index: 1;
         }
@@ -98,6 +104,12 @@
             border: none;
             padding: 12px;
             border-radius: 42px;
+            cursor: pointer;
+        }
+
+        .sign:hover {
+            background-color: black;
+            color: white;
         }
 
 
@@ -143,8 +155,14 @@
             border: none;
             padding: 16px 20px;
             border-radius: 42px;
+            cursor: pointer;
 
 
+        }
+
+        .btn button:hover {
+            background-color: black;
+            color: white;
         }
 
         button.btn2 {
@@ -157,7 +175,10 @@
 
 
             border-radius: 42px;
+            cursor: pointer;
         }
+
+
 
 
 
@@ -170,8 +191,11 @@
             position: absolute;
             left: 580px;
             z-index: 2;
+            cursor: pointer;
 
         }
+
+       
 
         .top-action {
             width: 30px;
@@ -184,6 +208,12 @@
             justify-content: center;
             align-items: center;
             cursor: pointer;
+            cursor: pointer;
+        }
+
+        .top-action:hover {
+              background-color: #84B74F;
+            color: white;
         }
 
         .top-action img {
@@ -232,6 +262,7 @@
             gap: 10px;
             margin-bottom: 80px;
             box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.10);
+            cursor: pointer;
         }
 
 
@@ -241,6 +272,10 @@
             border: solid 10px #84B74F;
             border-radius: 92px;
             top: -57px;
+        }
+
+         .card img:hover {
+            transform: scale(1.2);
         }
 
         p.description {
@@ -257,6 +292,12 @@
             border: none;
             padding: 16px 20px;
             border-radius: 42px;
+            cursor: pointer;
+        }
+
+        .card button:hover {
+            background-color: black;
+            color: white;
         }
 
         .price {
@@ -297,6 +338,7 @@
             font-size: 50px;
             text-align: center;
             font-weight: 800;
+            margin-bottom: 10px;
 
         }
 
@@ -322,7 +364,7 @@
             /* border: solid 1px grey; */
             border-radius: 18px;
             width: 344px;
-            padding: 13px;
+            padding: 40px;
             display: flex;
             flex-direction: column;
             justify-content: center;
@@ -357,9 +399,8 @@
 
         /* why choose us */
         .regular {
-            height: 230px;
+            min-height: 230px;
 
-            margin: auto;
         }
 
         .regular h2 {
@@ -367,6 +408,7 @@
             font-size: 50px;
             text-align: center;
             font-weight: 800;
+            margin-bottom: 10px;
 
         }
 
@@ -378,6 +420,98 @@
             color: #6d6a6a;
 
 
+        }
+
+
+        .our-chef {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .chef {
+            height: 200px;
+
+        }
+
+        .chef-card {
+            background-color: white;
+            /* border: solid 1px grey; */
+            border-radius: 18px;
+            width: 344px;
+            /* padding: 40px; */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.10);
+        }
+
+        .chef-card img {
+            padding-top: 40px;
+            width: 300px;
+        }
+
+        .chef h2 {
+
+            font-size: 50px;
+            text-align: center;
+            font-weight: 800;
+            margin-bottom: 10px;
+
+        }
+
+        .chef p {
+
+            text-align: center;
+            font-size: 16px;
+            color: #6d6a6a;
+
+
+        }
+
+
+        footer {
+            background: #E6F1D9;
+            /* padding: 40px; */
+            margin: 31px;
+            border-radius: 18px;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            gap: 10px;
+        }
+
+        .items {
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            text-align: left;
+        }
+
+        .items h3 {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+
+        .items p {
+
+
+            font-size: 16px;
+            color: #6d6a6a;
+            line-height: 1.8;
+            cursor: pointer;
+
+
+        }
+
+        .items p:hover {
+            color: #000000;
         }
     </style>
 
@@ -734,6 +868,64 @@
 
             </div>
         </div>
+
+
+        <div class="our-chef">
+            <div class="chef">
+                <h2>Our Special Chef</h2>
+                <p>
+                    Featured below are some of our special chefs who work <br>
+                    to prepare your meals</p>
+            </div>
+
+            <div class="menu">
+                <div class="chef-card ">
+                    <img src="assest/chef 1.png" alt="">
+                </div>
+
+                <div class="chef-card ">
+                    <img src="assest/chef 3.png" alt="">
+                </div>
+
+                <div class="chef-card ">
+                    <img src="assest/chef 2.png" alt="">
+                </div>
+            </div>
+        </div>
+
+
+
+        <footer>
+            <div class="items">
+                <h3>Menu</h3>
+                <p>Home</p>
+                <p>Why choose</p>
+                <p>Special Chef's</p>
+                <p>Regular-Food</p>
+            </div>
+
+
+            <div class="items">
+                <h3>Help</h3>
+                <p>Privacy</p>
+                <p>Terms and Condition</p>
+                <p>Policy</p>
+
+            </div>
+
+
+            <div class="items">
+                <h3>Contact</h3>
+                <p>+923 123 456 7890</p>
+                <p>foodied@.gmail.com</p>
+                <p>741, G1 Block, Joher Town</p>
+
+            </div>
+
+
+        </footer>
+
+
     </div>
 </body>
 
